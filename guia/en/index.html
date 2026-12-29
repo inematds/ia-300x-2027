@@ -1,0 +1,1069 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="guia-formato" content="2.1">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Conta dos 300 Anos — will AI do it alone by the end of 2027?</title>
+<meta name="description" content="A viral calculation says AI will handle a 300-year work task on its own by the end of 2027. See what was measured, what is a bet, and how to measure your own curve.">
+<meta property="og:title" content="Will AI do 300 years of work on its own by the end of 2027?">
+<meta property="og:description" content="What was measured, what is a bet, and a calculator to redo the math. Free at inema.club.">
+<meta property="og:image" content="https://inematds.github.io/ia-300x-2027/guia/assets/banner-en.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/ia-300x-2027/guia/">
+<link rel="alternate" hreflang="en" href="https://inematds.github.io/ia-300x-2027/guia/en/">
+<link rel="alternate" hreflang="es" href="https://inematds.github.io/ia-300x-2027/guia/es/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
+    --txt:#e9e9ee; --mut:#9a9aa6;
+    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
+    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
+    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    color-scheme:dark;
+  }
+  body.light{
+    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
+    --txt:#1a1a22; --mut:#5b5b68;
+    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
+    --dica:#FEF9C3; --dica-b:#EAB308;
+    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
+    color-scheme:light;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+  body{margin:0;background:var(--bg);color:var(--txt);font:400 17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
+  p{margin:0}
+  a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
+  svg{flex:none}
+  code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  .col{max-width:760px}
+  .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+  /* barra do topo */
+  .topo{border-bottom:1px solid var(--line)}
+  .topo .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;min-height:48px}
+  .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
+  .marca{display:inline-flex;align-items:center;gap:7px}
+  .marca .logo{color:var(--amb-t)}
+  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
+  .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
+  .lang{display:inline-flex;gap:2px}
+  .lang a{color:var(--mut);padding:.35em .55em;border-radius:6px}
+  .lang a.on{color:var(--txt);background:var(--bg2)}
+
+  /* TOPO */
+  .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-areas:"top f2" "bot f1";column-gap:44px;row-gap:26px;align-items:start;padding-top:40px;padding-bottom:56px}
+  .h-top{grid-area:top}.h-bot{grid-area:bot;align-self:start}
+  .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
+  .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
+  .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
+  .manchete .l{display:block;text-wrap:balance}
+  .manchete em{font-style:normal;color:var(--amb-t)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
+  .cta{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
+  body.light a.btn{text-decoration:none}
+  .btn svg{width:18px;height:18px}
+  .btn.ghost{background:transparent;color:var(--txt);border-color:var(--line);font-weight:600}
+  .btn:hover{filter:brightness(1.07)} .btn.ghost:hover{border-color:var(--mut);filter:none}
+  .fatos{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:8px;font-size:.97rem}
+  .fatos li{display:flex;gap:10px;align-items:flex-start}
+  .fatos svg{width:18px;height:18px;margin-top:.22em}
+  .hero .f1,.hero .f2{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35);align-self:start}
+  .hero .f2{grid-area:f2}.hero .f1{grid-area:f1}
+  .hero .f1 img,.hero .f2 img{display:block;width:100%;height:auto}
+  .hero .f1 img{aspect-ratio:16/9;object-fit:cover}
+
+  /* seções */
+  section{padding:68px 0;border-top:1px solid var(--line)}
+  h2{font-size:clamp(1.6rem,3.5vw,2.3rem);font-weight:800;text-wrap:balance}
+  .sub{color:var(--mut);margin-top:12px;max-width:40em}
+  .kicker{font:800 clamp(1.35rem,2.6vw,1.75rem)/1.1 Sora,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--amb-t);margin-bottom:14px;padding-bottom:12px;border-bottom:3px solid var(--fill);display:inline-block}
+  .frase{font-size:clamp(1.1rem,1.6vw,1.25rem);line-height:1.6}
+  .tres-j{margin:16px 0;padding-left:1.2em;display:grid;gap:8px;font-size:1.05rem}
+  .tres-j b{color:var(--amb-t)}
+  .mut{color:var(--mut);font-size:.97rem}
+  .analogia{margin-top:22px;background:var(--dica);border:1px solid var(--line);border-left:4px solid var(--dica-b);border-radius:10px;padding:14px 18px;max-width:52em}
+  .analogia b{font-family:Sora,sans-serif;font-weight:600}
+  .largo{margin:28px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+  .largo img{display:block;width:100%;height:auto}
+  .largo.topo-sec{margin:0}
+  .risco{border:0;border-top:1px solid var(--line);margin:44px 0 40px}
+
+  /* o que é: as duas letras */
+  .gemeas{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px;max-width:640px}
+  .gemea{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;text-align:center}
+  .gemea.f{border-color:var(--bad);background:var(--badbg)}
+  .gemea .letra{font:700 4.2rem/1.1 "JetBrains Mono",monospace}
+  .gemea .cod{font:700 1rem "JetBrains Mono",monospace;margin-top:6px}
+  .gemea .rot{font:600 .78rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin-top:6px}
+  .gemea.f .rot{color:var(--bad)}
+  .exemplo{display:inline-block;font:700 .72rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;background:var(--fill);color:var(--tinta);border-radius:999px;padding:.25em .7em;margin-left:.4em;vertical-align:middle}
+
+  /* públicos */
+  .publicos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+  .pub{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+  .quem-img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;display:block}
+  .pub h3{font-size:1.15rem;font-weight:800;margin:16px 18px 8px}
+  .pub p{margin:0 18px;color:var(--mut);font-size:.97rem}
+  .pub .usa{margin:auto 18px 18px;padding-top:12px;color:var(--txt);font-size:.9rem}
+  .pub .usa b{color:var(--amb-t)}
+
+  /* passos */
+  .passos{margin-top:34px;display:grid;gap:16px;max-width:860px}
+  .passo{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+  .passo header{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+  .n{flex:none;width:46px;height:46px;border-radius:12px;background:var(--fill);color:var(--tinta);font:800 1.4rem/46px Sora,sans-serif;text-align:center}
+  .passo h3{font-size:clamp(1.2rem,2.2vw,1.45rem);font-weight:800}
+  .quem{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;align-items:start;padding:11px 0;border-top:1px solid var(--line)}
+  .tag{display:inline-block;justify-self:start;margin-top:.15em;font:600 .75rem/1 Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:.5em .65em;border-radius:6px;border:1px solid var(--dash);color:var(--txt);white-space:nowrap}
+  .tag.prog{background:var(--fill);border-color:var(--fill);color:var(--tinta)}
+  .tag.ia{background:var(--txt);border-color:var(--txt);color:var(--bg)}
+  .porque{border-top:1px solid var(--line);padding-top:12px;color:var(--mut);font-size:.97rem}
+  .porque span{font:600 .75rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--txt);margin-right:.6em}
+
+  /* as 3 respostas: faixa com animação à esquerda */
+  .jeitos-l{display:grid;gap:40px;margin-top:32px}
+  .jeito-l{display:grid;grid-template-columns:400px minmax(0,1fr);gap:32px;align-items:start;padding-bottom:40px;border-bottom:1px solid var(--line)}
+  .jl-txt{display:flex;flex-direction:column;gap:12px}
+  .jl-txt .num{font:600 .8rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+  .jl-txt h3{font-size:1.5rem;font-weight:800}
+  .jl-txt .bom{font-weight:600}
+  .jl-txt .analogia{margin-top:4px}
+  .chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+  .chips li{font:600 .78rem Inter,sans-serif;padding:.35em .6em;border-radius:6px;border:1px solid var(--dash)}
+  .scan{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:12px 14px 16px}
+  .scan .ctl{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px;font:600 .78rem Sora,sans-serif;color:var(--mut)}
+  .scan .ctl button{background:transparent;border:1px solid var(--line);color:var(--txt);border-radius:8px;padding:.25em .7em;font:600 .78rem Sora,sans-serif;cursor:pointer}
+  .scan .lbl{font:600 .72rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin:10px 0 6px}
+  .letras{display:flex;flex-wrap:wrap;gap:3px}
+  .lt{position:relative;display:flex;flex-direction:column;align-items:center;min-width:26px}
+  .lt .c{display:block;width:100%;text-align:center;font:700 1.35rem/1.6 "JetBrains Mono",monospace;border:1px solid var(--line);border-radius:6px;background:var(--card);transition:background .25s,border-color .25s,color .25s}
+  .lt .r{font:600 .62rem/1.2 Sora,sans-serif;color:var(--bad);margin-top:4px;min-height:1.6em;text-align:center;opacity:0;transition:opacity .25s;white-space:nowrap}
+  .lt.cur .c{border-color:var(--amb)}
+  .lt.ok .c{color:var(--txt)}
+  .lt.imp .c{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+  .lt.imp .r{opacity:1}
+  .lt.esp .c{border-color:var(--amb);border-style:dashed}
+  .lt.esp .r{opacity:1;color:var(--mut)}
+  .verdade{font:700 1.05rem "JetBrains Mono",monospace;min-height:1.6em;overflow-wrap:anywhere;opacity:0;transition:opacity .3s}
+  .veredito{margin-top:12px;border-radius:10px;padding:10px 12px;font:700 .95rem Sora,sans-serif;opacity:0;transition:opacity .3s;border:1px solid var(--line)}
+  .veredito.s{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+  .veredito.a{border-color:var(--amb);border-style:dashed}
+  .veredito.k{border-color:var(--ok);color:var(--ok)}
+  .scan.fim .verdade,.scan.fim .veredito{opacity:1}
+  .tabela-wrap{overflow-x:auto;margin-top:48px;border:1px solid var(--line);border-radius:14px}
+  .tabela{border-collapse:collapse;width:100%;min-width:620px;font-size:.95rem}
+  .tabela th,.tabela td{padding:12px 14px;border-top:1px solid var(--line);text-align:left;vertical-align:top}
+  .tabela thead th{border-top:none;font:800 .95rem Sora,sans-serif;background:var(--bg2)}
+  .tabela tbody th{font-weight:600;white-space:nowrap}
+
+  /* questões */
+  .questao{margin-top:36px;padding-top:28px;border-top:1px dashed var(--line)}
+  .questao:first-of-type{border-top:none;padding-top:0}
+  .q-tit{display:flex;align-items:center;gap:14px;font-size:clamp(1.3rem,2.6vw,1.7rem);font-weight:800}
+  .q-tit span{flex:none;width:42px;height:42px;border-radius:12px;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.2rem}
+  .duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
+  .bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}
+  .bloco h3{font-size:1.15rem;font-weight:800;margin-bottom:8px}
+  .bloco p + p{margin-top:12px}
+  .medido{border-left:3px solid var(--fill);padding-left:12px;font-weight:500}
+  .msgs{display:grid;gap:10px;margin-top:6px}
+  .msg{background:#1f2c33;color:#e9edef;border-radius:14px 14px 14px 4px;padding:12px 14px;font-size:.97rem;max-width:30em}
+  .msg u{color:#53bdeb;text-decoration:underline}
+  .lista{list-style:none;margin:0;padding:0}
+  .lista li{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line)}
+  .lista li:first-child{border-top:none}
+  .lista svg{width:18px;height:18px;margin-top:.28em;color:var(--mut)}
+  .lista.sim svg{color:var(--txt)}
+  .lista strong{font-weight:600;display:block}
+  .lista span{color:var(--mut);font-size:.97rem}
+
+  /* começar */
+  .tres{list-style:none;counter-reset:c;margin:28px 0 0;padding:0;display:grid;gap:12px}
+  .tres li{counter-increment:c;display:grid;grid-template-columns:34px minmax(0,1fr);gap:14px;align-items:start}
+  .tres li::before{content:counter(c);width:34px;height:34px;border-radius:10px;border:1px solid var(--dash);font:800 1rem/32px Sora,sans-serif;text-align:center}
+  .tres p{padding-top:.2em}
+  .pedido{margin-top:26px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}
+  .pedido-barra{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;padding:12px 14px 12px 18px;border-bottom:1px solid var(--line)}
+  .pedido-barra p{font-size:.95rem;color:var(--mut)}
+  .pedido-barra .btn{min-height:44px;padding:.5em 1.05em}
+  .pedido pre{margin:0;padding:18px;font:400 .9rem/1.65 ui-monospace,"SF Mono",Menlo,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--txt)}
+  .cartoes3{display:grid;grid-template-columns:1fr;gap:12px;margin-top:22px}
+  .cartoes3 h3{font-size:1.05rem;margin-bottom:6px}
+
+  /* vídeos */
+  .video16{margin-top:26px;position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#000;max-width:860px}
+  .video16 iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .videos{display:grid;grid-template-columns:repeat(2,minmax(0,260px));gap:16px;margin-top:26px}
+  .short{margin:0}
+  .short a{position:relative;display:block;aspect-ratio:9/16;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--bg2)}
+  .short img{width:100%;height:100%;object-fit:cover;display:block}
+  .short .play{position:absolute;inset:0;margin:auto;width:64px;height:64px;border-radius:50%;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.4rem}
+  .short figcaption{margin-top:10px;font:600 .95rem Sora,sans-serif}
+
+  /* medido */
+  .numeros{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:26px}
+  .numero{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:8px}
+  .numero b{font:800 2.1rem/1 Sora,sans-serif;color:var(--amb-t)}
+  .numero span{color:var(--mut);font-size:.93rem}
+
+  /* perguntas */
+  .faq{margin-top:26px;border-top:1px solid var(--line)}
+  .faq details{border-bottom:1px solid var(--line)}
+  .faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:17px 2px;font:600 1.05rem/1.35 Sora,sans-serif}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";flex:none;font:400 1.5rem/1 Inter,sans-serif;color:var(--mut)}
+  .faq details[open] summary::after{content:"\2212"}
+  .faq details p{padding:0 2px 18px;color:var(--mut);max-width:42em}
+
+  .fecho{text-align:center}
+  .fecho h2{max-width:20em;margin:0 auto}
+  .fecho p{margin:16px auto 0;max-width:30em;font-size:1.1rem}
+  .fecho .cta{justify-content:center;margin-top:22px}
+  .tresv{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 20px;margin-top:20px;font-size:.95rem}
+
+  footer{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--mut);font-size:.9rem}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
+  footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
+  footer a{color:var(--mut)}
+  footer a.inema{color:var(--sky)}
+  .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
+
+  @media (max-width:900px){
+    .hero .wrap{grid-template-columns:1fr;grid-template-areas:"top" "bot" "f2" "f1";gap:28px;padding-top:34px;padding-bottom:48px}
+    .publicos{grid-template-columns:1fr}
+    .jeito-l{grid-template-columns:1fr}
+    .duas{grid-template-columns:1fr}
+    .numeros{grid-template-columns:1fr 1fr}
+    .menu{display:none}
+    section{padding:52px 0}
+  }
+  @media (max-width:480px){
+    .wrap{padding:0 16px}
+    .manchete{font-size:clamp(1.6rem,6.4vw,2.2rem)}
+    .cta .btn{flex:1 1 auto}
+    .passo,.bloco{padding:18px}
+    .quem{grid-template-columns:1fr;gap:7px}
+    .n{width:40px;height:40px;line-height:40px;font-size:1.2rem}
+    .videos{grid-template-columns:1fr 1fr;gap:12px}
+    .numeros{grid-template-columns:1fr}
+    .pedido-barra .btn{width:100%}
+    .gemea .letra{font-size:3.2rem}
+    .lt{min-width:22px}
+    .lt .c{font-size:1.1rem}
+  }
+  @media (max-width:640px){
+    .tabela-wrap{position:relative;background:linear-gradient(to left,rgba(250,204,21,.18),transparent 28px) right/28px 100% no-repeat}
+    .tabela-wrap::before{content:"\2194";position:sticky;left:0;display:block;text-align:right;padding:6px 10px 0;color:var(--amb-t);font:700 1rem Sora,sans-serif}
+  }
+
+  /* cenas (novo-guia.py): base comum; o desenho de cada cena vem do <style> do corpo */
+  .scan [data-at]{opacity:.16;transition:opacity .3s,transform .3s,background .3s,border-color .3s}
+  .scan [data-at].on{opacity:1}
+  .scan .ctl>span{min-width:0}.scan .ctl button{flex:none;min-height:32px}
+  .q-img{margin:0;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+  .q-img img{display:block;width:100%;height:100%;object-fit:cover}
+  /* mapa "O que gasta IA" (#custos, D40): no celular cada etapa vira um bloco, para a variável aparecer sem arrastar */
+  #custos .tres-c{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:26px 0}
+  #custos code{overflow-wrap:anywhere}#custos table{width:100%;border-collapse:collapse}
+  @media(max-width:820px){#custos .tres-c{grid-template-columns:1fr}}
+  @media(max-width:540px){#custos table{min-width:0;display:block}#custos tbody,#custos thead{display:block}#custos tr:first-child{display:none}
+    #custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos td{display:block;padding:1px 0;border:0}#custos td:first-child{font-family:Sora;font-weight:800}}
+  .cta .btn{text-align:center}.tresv span{color:var(--mut)}.fonte{font-size:.93rem}
+
+
+/* ===== formato 2.1: soma ao CSS do modelo v2.0. A quantidade de partes é a do projeto ===== */
+:root{--okbg:#10231f}
+body.light{--okbg:#e3f5f0}
+.pular{position:absolute;left:-999px}.pular:focus{left:12px;top:12px;z-index:20;background:var(--fill);color:var(--tinta);padding:10px 16px;border-radius:10px}
+.h2b{margin-top:44px}
+[hidden]:not([hidden=until-found]){display:none!important}
+h4,h5{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.2;letter-spacing:-.01em}
+
+/* mapa: 4 portas */
+.mapa{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;margin-top:30px}
+.mp{display:flex;flex-direction:column;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;color:var(--txt);text-decoration:none;padding-bottom:18px;transition:border-color .2s}
+.mp:hover{border-color:var(--amb)}
+.mp img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;margin-bottom:6px}
+.mp>span,.mp>b{margin:0 16px}
+.mp-n{font:600 .9rem Sora,sans-serif;color:var(--amb-t)}
+.mp b{font:800 1.1rem/1.25 Sora,sans-serif;letter-spacing:-.01em}
+.mp-d{color:var(--mut);font-size:.95rem;line-height:1.5}
+
+/* trilha presa no topo enquanto se lê os níveis */
+.trilha{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(88px,1fr);overflow-x:auto;scrollbar-width:none;gap:8px;position:sticky;top:0;z-index:6;background:var(--bg);padding:14px 0 10px;margin:30px 0 34px}
+.trilha a{border-top:4px solid var(--line);padding:9px 0;min-height:44px;color:var(--mut);text-decoration:none;font:600 .95rem/1.3 Sora,sans-serif}
+.trilha a.visto{border-color:var(--dash)}
+.trilha a[aria-current]{border-color:var(--fill);color:var(--txt);font-weight:800}
+.trilha a:hover{color:var(--txt)}
+
+.parte{scroll-margin-top:84px}
+.parte+.parte{margin-top:72px}
+.js .parte+.parte{margin-top:0}
+.p-tit{font-size:clamp(1.7rem,4vw,2.6rem);font-weight:800;text-wrap:balance;max-width:18em}
+.p-tit:focus{outline:none}
+.resposta{font-size:clamp(1.15rem,1.9vw,1.35rem);line-height:1.5;max-width:36em;margin:16px 0 34px}
+.resposta b{color:var(--amb-t)}
+body.light .resposta b{background:linear-gradient(transparent 62%,#FACC15 62%)}
+.parte h4{font-size:clamp(1.15rem,2.1vw,1.4rem);font-weight:800}
+
+/* o desenho em que a pessoa mexe */
+.lab{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:clamp(16px,3vw,28px)}
+.lab h4{margin-bottom:18px}
+.op-t{font:600 .95rem Sora,sans-serif;margin-bottom:8px}
+.ops{display:flex;flex-wrap:wrap;gap:8px}
+.ops button,.chave{font:600 1rem/1.3 Inter,sans-serif;color:var(--txt);background:var(--card);border:1px solid var(--dash);border-radius:10px;padding:10px 15px;min-height:46px;cursor:pointer;text-align:left}
+.ops button:hover,.chave:hover{border-color:var(--amb)}
+.ops button[aria-pressed=true]{border-color:var(--amb);box-shadow:inset 0 0 0 1px var(--amb)}
+body.light .ops button[aria-pressed=true]{background:var(--dica)}
+.chave{display:inline-flex;align-items:center;gap:12px;margin-top:14px}
+.chave i{flex:none;width:46px;height:26px;border-radius:99px;background:var(--dash);position:relative;transition:background .2s}
+.chave i::after{content:"";position:absolute;left:3px;top:3px;width:20px;height:20px;border-radius:50%;background:#fff;transition:transform .2s}
+.chave[aria-pressed=true] i{background:var(--ok)}
+.chave[aria-pressed=true] i::after{transform:translateX(20px)}
+[data-conta][aria-pressed=true] i{background:var(--bad)}
+.chaves{display:flex;flex-wrap:wrap;gap:8px}.chaves .chave{margin:0}
+.cx,.lugar{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;min-width:0;transition:border-color .25s,background .25s}
+.cx h5,.lugar h5{font-size:1rem;margin-bottom:10px}
+.cx small{display:block;color:var(--mut);font-size:.95rem;line-height:1.5;margin-top:8px}
+.moral{margin-top:18px;font-weight:600;font-size:1.08rem;min-height:3.2em;max-width:40em}
+.mini{color:var(--mut);font-size:.93rem;margin-top:16px}
+
+.dois{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:20px}
+.lugar ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.lugar li{border:1px solid var(--line);border-radius:10px;padding:10px 13px;transition:opacity .25s}
+.lugar.com li{border-color:var(--ok);background:var(--okbg)}
+.fechada .emp{border-color:var(--bad);background:var(--badbg)}
+.fechada .emp li{text-decoration:line-through;color:var(--mut);border-style:dashed}
+.fechada .emp h5::after{content:" · " attr(data-fechada);color:var(--bad)}
+
+.cena{display:grid;grid-template-columns:minmax(0,1fr) 64px minmax(0,1fr);margin-top:20px}
+.arq{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 10px;border:1px solid var(--line);border-radius:10px;padding:10px 13px;font:500 .95rem/1.4 "JetBrains Mono",monospace;color:var(--mut)}
+.arq+.arq{margin-top:8px}
+.arq span{font:600 .93rem/1.4 Inter,sans-serif}
+.arq.lido{border-color:var(--ok);background:var(--okbg);color:var(--txt)}.arq.lido span{color:var(--ok)}
+.arq.sumiu{border-style:dashed}
+.fio{display:grid;place-items:center}
+.fio i{display:block;width:100%;height:4px;background:var(--ok)}
+.corta .fio i{background:repeating-linear-gradient(90deg,var(--bad) 0 8px,transparent 8px 16px)}
+.fala{border:1px solid var(--ok);background:var(--okbg);border-radius:12px;padding:13px 15px}
+.corta .fala{border-color:var(--bad);background:var(--badbg)}
+
+.rota{display:grid;grid-template-columns:minmax(0,.7fr) 64px minmax(0,1.15fr) minmax(0,1.15fr);margin-top:20px}
+.rota .roda{border-color:var(--ok);background:var(--okbg)}
+.rota .criou{margin-left:14px;border-style:dashed}
+.rota .criou.igual{border-style:solid;border-color:var(--ok);background:var(--okbg)}
+.gr{font:800 1.2rem/1.25 Sora,sans-serif}
+.fichinha{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:22px 0 0}
+.fichinha dt{font:600 .95rem Sora,sans-serif;color:var(--mut)}
+.fichinha dd{margin:4px 0 0;font-weight:500}
+
+.fila{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.fila li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;display:grid;gap:4px;align-content:start;min-height:92px}
+.fila b{font:800 1rem Sora,sans-serif}
+.fila .sim{border-color:var(--ok);background:var(--okbg)}
+.fila .nao{border-color:var(--bad);background:var(--badbg)}
+.fila .pula{border-style:dashed;color:var(--mut)}
+
+/* faça */
+.faca-t{margin:48px 0 16px}
+.faz{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.faz li{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faz li>div{padding:16px 18px;min-width:0}
+.faz li>div+div{border-left:1px solid var(--line)}
+.faz h5{font-size:.95rem;font-weight:600;color:var(--mut);margin-bottom:6px;letter-spacing:0}
+.faz li>div:first-child h5{color:var(--amb-t)}
+main code{font-size:.88em;background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:.1em .4em;overflow-wrap:anywhere;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+
+.quiz{margin-top:48px}
+.quiz>p{margin:10px 0 14px;max-width:42em}
+.quiz .dito{margin:12px 0 0;min-height:1.6em;font-weight:600}
+.quiz [data-r=certo]{border-color:var(--ok);background:var(--okbg)}
+.quiz [data-r=errado]{border-color:var(--bad);background:var(--badbg)}
+
+.fundo{margin-top:40px}
+.fundo h4{margin-bottom:12px}
+.fundo details,.dobras details{border-top:1px solid var(--line)}
+.fundo details:last-child{border-bottom:1px solid var(--line)}
+.dobras{margin-top:34px}
+.fundo summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 2px;min-height:48px;font:600 1.02rem/1.35 Sora,sans-serif}
+.fundo summary::-webkit-details-marker{display:none}
+.fundo summary::after{content:"+";flex:none;font:400 1.5rem/1 Inter,sans-serif;color:var(--mut)}
+.fundo details[open] summary::after{content:"\2212"}
+.fundo details>p{padding:0 2px 18px;max-width:44em}
+.fundo .tabela-wrap,.lado .tabela-wrap{margin:4px 0 16px}
+.fundo .tabela{min-width:0}
+.dobras details>p,.dobras details>.duas{margin:0 0 20px;padding:0 2px;color:var(--txt);max-width:none}
+.dobras details[id]{scroll-margin-top:20px}
+.guarde{margin-top:26px;border:2px solid var(--fill);border-radius:14px;padding:18px 22px;font:600 clamp(1.1rem,2vw,1.3rem)/1.4 Sora,sans-serif}
+.guarde span{display:block;font-size:.95rem;color:var(--amb-t);margin-bottom:4px}
+.passa{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.lado{margin-top:76px}.lado h3{font-size:clamp(1.3rem,2.6vw,1.7rem);font-weight:800;margin-bottom:16px}
+.questao{margin-top:0;padding-top:24px;border-top:1px solid var(--line)}
+.questao .q-tit{font-size:1.25rem;margin-bottom:14px}
+
+@media(max-width:900px){
+  .mapa{grid-template-columns:1fr 1fr}
+  .faz li{grid-template-columns:1fr}
+  .faz li>div+div{border-left:0;border-top:1px solid var(--line)}
+  .faz li>div{padding:13px 18px}
+}
+@media(max-width:680px){
+  .mapa{grid-template-columns:1fr;gap:12px}
+  .mp{display:grid;grid-template-columns:112px minmax(0,1fr);grid-template-rows:auto auto 1fr;gap:4px 14px;padding:0}
+  .mp img{grid-row:1/4;height:100%;aspect-ratio:auto;margin:0}
+  .mp>span,.mp>b{margin:0 14px 0 0}.mp-n{padding-top:14px}.mp-d{padding-bottom:14px}
+  .cena,.rota{grid-template-columns:1fr}
+  .fio{height:30px}.fio i{width:4px;height:100%}
+  .corta .fio i{background:repeating-linear-gradient(0deg,var(--bad) 0 8px,transparent 8px 16px)}
+  .rota .criou{margin:10px 0 0}
+  .dois{grid-template-columns:1fr}
+  .fichinha{grid-template-columns:1fr;gap:12px}
+  .fila{grid-template-columns:1fr;gap:8px}.fila li{grid-template-columns:84px minmax(0,1fr);min-height:0}
+  .trilha a{font-size:.875rem}
+  .ops button{flex:1 1 auto}
+  .passa .btn{flex:1 1 100%}
+}
+@media(max-width:400px){.trilha{gap:5px}.trilha a{font-size:.8125rem;letter-spacing:-.02em}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@media print{.parte[hidden]{display:block!important}.trilha,.passa{display:none}}
+.antes{margin:0 0 16px;max-width:46em;color:var(--mut)}.antes b{color:var(--txt)}
+@media(max-width:640px){.tabela.empilha{min-width:0;display:block}.empilha thead{display:none}.empilha tbody,.empilha tr,.empilha th,.empilha td{display:block}
+.empilha tr{padding:14px 16px;border-top:1px solid var(--line)}.empilha tr:first-child{border-top:0}.tabela.empilha th{border:0;padding:0 0 6px;font:800 1.1rem Sora,sans-serif}.tabela.empilha td{border:0;padding:3px 0}
+.empilha td::before{content:attr(data-c) ": ";color:var(--mut)}.lado .tabela-wrap::before{display:none}.lado .tabela-wrap{background:none}}
+.bloco.questao,.bloco.questao:first-of-type{padding:24px;border:1px solid var(--line)}
+#comecar>.antes{margin:18px 0 0;max-width:40em}
+@media(max-width:480px){.bloco.questao,.bloco.questao:first-of-type{padding:18px}}
+
+/* ===== v2.1 (25/12/2026): cor de sempre: preto e amarelo; quem traz cor são as imagens ===== */
+body{--cor:var(--amb-t);--corf:var(--fill)}
+.mp-n{color:var(--cor)}.mp:hover{border-color:var(--corf)}
+.trilha a.cor1,.trilha a.cor2,.trilha a.cor3,.trilha a.cor4{border-top-width:5px}
+.trilha a[aria-current]{border-color:var(--corf);color:var(--cor)}
+.p-topo{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(20px,4vw,48px);align-items:center;margin-bottom:34px}
+.p-topo figure{margin:0}.p-topo img{display:block;width:100%;height:auto;border-radius:16px}
+.p-topo .resposta{margin-bottom:0}
+.parte .resposta b{color:var(--cor)}body.light .parte .resposta b{background:none}
+.lab .ops button[aria-pressed=true]{border-color:var(--corf);box-shadow:inset 0 0 0 1px var(--corf)}
+.faca-cab{margin:64px 0 18px;padding-top:44px;border-top:1px solid var(--line)}
+.faca-cab .kicker{color:var(--cor);border-color:var(--corf)}
+.faca-cab .faca-t{margin:0;font-size:clamp(1.5rem,3.2vw,2.1rem);text-wrap:balance}
+.faz li>div:first-child h5{color:var(--cor)}
+.parte .guarde{border-color:var(--corf)}.parte .guarde span{color:var(--cor)}
+.lado tr[class^=cor] th{color:var(--cor)}
+#passos .passos{grid-template-columns:repeat(2,minmax(0,1fr));max-width:none}
+#passos .passo{display:flex;flex-direction:column}#passos .passo .porque{margin-bottom:16px}
+#passos .passo .ir{margin-top:auto;align-self:flex-start;font:600 1rem Sora,sans-serif;color:var(--cor);text-underline-offset:4px;min-height:44px;display:flex;align-items:center}
+.onde{margin-top:24px}
+@media(max-width:900px){.p-topo{grid-template-columns:1fr}#passos .passos{grid-template-columns:1fr}}
+@media(max-width:680px){.faca-cab{margin-top:44px;padding-top:32px}}
+
+.q-foto{display:block;width:calc(100% + 48px);max-width:none;height:auto;aspect-ratio:16/8;object-fit:cover;margin:-24px -24px 22px;border-radius:13px 13px 0 0}
+.kit-foto{margin:0 0 34px}.kit-foto img{display:block;width:100%;height:auto;aspect-ratio:16/7;object-fit:cover;border-radius:16px}
+@media(max-width:480px){.q-foto{width:calc(100% + 36px);margin:-18px -18px 18px}}
+
+.faca-cab{scroll-margin-top:64px}
+@media(max-width:900px){.topo .menu{display:flex;order:9;flex:1 0 100%;flex-wrap:nowrap;overflow-x:auto;gap:8px;padding:2px 0 10px;scrollbar-width:none}
+.topo .menu a{white-space:nowrap;border:1px solid var(--line);border-radius:99px;padding:9px 14px;color:var(--txt)}}
+@media(max-width:540px){#custos td[data-c]::before{content:attr(data-c) ": ";color:var(--mut)}#custos td{color:var(--txt)}}
+
+.sub+.parte .p-topo{margin-top:34px}
+/* desenho pronto: .ops[data-grupo] com botões data-ver, e um [data-caso] para cada combinação */
+.lab [data-grupo]+[data-grupo]{margin-top:10px}.lab [data-caso]{margin-top:18px}.lab [data-caso] p{margin:8px 0 0;max-width:42em}
+
+.questao .q-img{max-width:620px;margin:18px 0}
+#importantes h2{margin-bottom:28px}
+#vozes,#empregos{scroll-margin-top:16px}img[src*="banner"],img[src*="hero"]{aspect-ratio:16/9}img[src*="quem-"],img[src*="parte-"],img[src*="questao-"]{aspect-ratio:3/2}#jeitos .lado{position:relative;z-index:7;background:var(--bg);padding-top:20px;margin-top:56px}#passos .passos{grid-template-columns:1fr}.lado .sub{margin-bottom:16px}
+.lab .mini{margin-top:14px}.lab .ops+.ops{margin-top:10px}
+</style>
+</head>
+<body>
+<a class="pular" href="#conteudo">Skip to content</a>
+<div class="topo"><div class="wrap">
+  <span class="marca">
+    <a class="logo" href="#top">📈 A Conta dos 300 Anos</a>
+    <span class="sep" aria-hidden="true">|</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <span class="sep" aria-hidden="true">-</span>
+    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+  </span>
+  <nav class="menu" aria-label="Sections"><a href="#jeitos">4 questions</a><a href="#vozes">Who said what</a><a href="#passos">How to do it</a><a href="#quanto-custa">How much it costs</a><a href="#fontes">Sources</a></nav>
+  <span class="lang" aria-label="Language"><a href="../">PT</a><a class="on" aria-current="true" href="./">EN</a><a href="../es/">ES</a></span>
+</div></div>
+
+<header class="hero" id="top"><div class="wrap">
+<div class="h-top">
+<h1>
+<span class="marcao"><span class="nm">A Conta dos 300 Anos</span> <span class="esp">what is measured and what is a bet</span></span><span class="vh">: </span>
+<span class="manchete"><span class="l">The math says 300 years.</span> <span class="l">The data stops at 3 hours.</span> <span class="l"><em>What about your future?</em></span></span>
+</h1>
+<p class="lead">A calculation that went viral says that, by the end of 2027, an AI will do on its own a task that would take 300 years of work. On its chart, the last measured point is a 3-hour task. If you are studying or choosing a career, see where the number came from, why studying is still worth it, and how to measure your own curve.</p>
+</div>
+<figure class="f2"><img alt="Banner for A Conta dos 300 Anos: what was measured and what is a bet" height="788" src="../assets/banner-en.jpg" width="1400"/></figure>
+<div class="h-bot">
+<div class="cta">
+<a class="btn" href="#comecar">Copy the prompt and start</a>
+<a class="btn ghost" href="../assets/calculadora.html?lang=en/" target="_blank" rel="noopener">Open the calculator</a>
+</div>
+<ul class="fatos">
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Free. The calculator opens in your browser, with nothing to install.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Each number says if it was measured, estimated, or projected.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Sources checked on December 29, 2026, with links.</span></li>
+</ul>
+</div>
+<figure class="f1"><img alt="A young person at a desk with a laptop looks at a very tall tower of calendars" height="733" src="../assets/hero.jpg" width="1100"/></figure>
+</div></header>
+
+<main id="conteudo">
+
+<section id="resumo"><div class="wrap"><div class="col">
+<p class="kicker">What this kit is for</p>
+<p class="frase"><strong>You saw a huge prediction about AI and don't know whether to believe it.</strong> This free kit takes one of them, the 300-year one, and shows:</p>
+<ul class="tres-j">
+<li>where the math came from, with a calculator so you can redo it;</li>
+<li>what has already been measured, by whom, and with what success rate;</li>
+<li>what could slow the trend line, and how to measure what AI already does in your studies or work.</li>
+</ul>
+<p class="mut">At the end, a table brings together ten well-known voices on AI, with the date of each statement. Some that are passed around as new are from 2024 and 2025. INEMA redid the math but did not test the models mentioned.</p>
+<h2 style="margin-top:44px">What “300 years of work” means</h2>
+<p class="sub">It doesn't mean AI runs for 300 years. It's the size of the task, counted as the time an experienced person would take. If you do it in three hours, it's a three-hour task, even if AI finishes it in ten minutes.</p>
+<p class="analogia"><b>Like in everyday life:</b> it's like calling a move a “one-day job.” The truck may be faster. The size of the move is the same.</p>
+</div></div></section>
+
+<section id="quem"><div class="wrap">
+<p class="kicker">Where to start</p>
+<h2>Pick the line that sounds like you</h2>
+<p class="sub">These are four questions about the same topic. You can start with any of them.</p>
+<div class="mapa">
+<a class="mp" href="#parte-1"><img alt="Very tall stack of blank calendars seen from below" height="507" loading="lazy" src="../assets/quem-1.jpg" width="760"><span class="mp-n">1 · The math</span><b>“Where did 300 years come from?”</b><span class="mp-d">You want to understand the number before repeating it.</span></a>
+<a class="mp" href="#parte-2"><img alt="Steel stopwatch with a blank dial" height="507" loading="lazy" src="../assets/quem-2.jpg" width="760"><span class="mp-n">2 · The measure</span><b>“What can AI really do already?”</b><span class="mp-d">You want to tell tests apart from predictions.</span></a>
+<a class="mp" href="#parte-3"><img alt="Bouquet made of network cables on top of a server" height="507" loading="lazy" src="../assets/quem-3.jpg" width="760"><span class="mp-n">3 · The brakes</span><b>“What can go wrong?”</b><span class="mp-d">You heard about the agents that set up a wedding.</span></a>
+<a class="mp" href="#parte-4"><img alt="School backpack and blank ID badge side by side, with a pencil" height="507" loading="lazy" src="../assets/quem-4.jpg" width="760"><span class="mp-n">4 · And you</span><b>“What do I do with this?”</b><span class="mp-d">You are studying, choosing a path, or just starting out.</span></a>
+</div>
+</div></section>
+
+<section id="passos"><div class="wrap">
+<figure class="largo topo-sec"><img alt="Chart with the guide's topics: the math, the measure, the brakes, who said what, jobs, and your curve" height="788" loading="lazy" src="../assets/banner-grade-en.jpg" width="1400"/></figure>
+<hr class="risco"/>
+<p class="kicker">How to do it</p>
+<h2>From a big claim to your own test in 3 steps</h2>
+<p class="sub">It works for the 300 years and for the next prediction that shows up on your phone.</p>
+<div class="passos">
+<article class="passo">
+<header><span class="n">1</span><h3>Redo the math</h3></header>
+<div class="quem"><span class="tag">You</span><p>Open the calculator and change the pace.</p></div>
+<div class="quem"><span class="tag">The program</span><p>Shows where the line lands at the end of 2027.</p></div>
+<p class="porque"><span>Why</span> A small change in pace takes you from one month to more than two centuries.</p>
+<a class="ir" href="#parte-1">See the four paces in part 1</a></article>
+<article class="passo">
+<header><span class="n">2</span><h3>Ask if it was measured</h3></header>
+<div class="quem"><span class="tag">You</span><p>Look for who measured it, when, and how often the AI got it right.</p></div>
+<div class="quem"><span class="tag ia">The AI</span><p>It can find this in a news story you paste in.</p></div>
+<p class="porque"><span>Why</span> Getting it right half the time and eight times out of ten are different yardsticks.</p>
+<a class="ir" href="#parte-2">Compare the numbers in part 2</a></article>
+<article class="passo">
+<header><span class="n">3</span><h3>Measure your curve</h3></header>
+<div class="quem"><span class="tag">You</span><p>Write down the biggest task the AI finished without you fixing it. Do it again in three months.</p></div>
+<p class="porque"><span>Why</span> Other people's curve is about coding and research. Yours is about your daily life.</p>
+<a class="ir" href="#parte-4">Build your own measure in part 4</a></article>
+</div>
+</div></section>
+
+<section id="jeitos"><div class="wrap">
+<p class="kicker">The 4 questions</p>
+<h2>Can you believe the 300 years?</h2>
+<p class="sub">You can do the math. You can't call it a measurement. Take one question at a time.</p>
+<nav class="trilha" aria-label="The 4 questions"><a href="#parte-1">1. The math</a><a href="#parte-2">2. The measurement</a><a href="#parte-3">3. The brakes</a><a href="#parte-4">4. And you</a></nav>
+
+<article class="parte" id="parte-1" aria-labelledby="p1h">
+<div class="p-topo"><div>
+<h3 class="p-tit" id="p1h">Where did the 300 years come from?</h3>
+<p class="resposta">A content creator took a research chart and asked the AI to stretch the line to the end of 2027. <b>The 300 years are the fastest of four scenarios.</b> The creator's own guess is different: about 10 years of work.</p>
+</div><figure><img alt="A row of dominoes that grow until they're giant" height="505" loading="lazy" src="../assets/parte-1.jpg" width="900"></figure></div>
+<div class="lab">
+<h4>The task doubles in size every so often. Pick the pace</h4>
+<div class="ops" data-grupo role="group" aria-label="The pace"><button type="button" data-ver="antigo">Every 7 months</button><button type="button" data-ver="meio">Every 3.3 months</button><button type="button" data-ver="novo">Every 1.7 months</button><button type="button" data-ver="acel">Faster and faster</button></div>
+<div aria-live="polite">
+<div class="cx" data-caso="antigo"><h5>About 1 month of work</h5><p>This is the pace from 2019 to 2025. Even the slowest scenario on the chart gives a month-long task, done with no help.</p></div>
+<div class="cx" data-caso="meio"><h5>About 5 months of work</h5><p>This is the pace from 2024 to early 2026, with measurements and estimates already mixed together.</p></div>
+<div class="cx" data-caso="novo"><h5>About 9 years of work</h5><p>This is the estimated pace since late 2025. That's close to the author's own guess.</p></div>
+<div class="cx" data-caso="acel"><h5>About 300 years of work</h5><p>This only happens if the doubling time shrinks to three weeks. The range drawn on the chart goes from 75 to 1,900 years.</p></div>
+</div>
+<div class="tabela-wrap"><table class="tabela empilha"><thead><tr><th>Doubles every</th><th>On the chart</th><th>Our math</th></tr></thead><tbody>
+<tr><th>7 months</th><td data-c="On the chart">1 month</td><td data-c="Our math">1.1 months</td></tr>
+<tr><th>3.3 months</th><td data-c="On the chart">5 months</td><td data-c="Our math">5.8 months</td></tr>
+<tr><th>1.7 months</th><td data-c="On the chart">9 years</td><td data-c="Our math">9.8 years</td></tr>
+<tr><th>1.7 months down to 3 weeks</th><td data-c="On the chart">300 years</td><td data-c="Our math">243 years</td></tr>
+</tbody></table></div>
+</div>
+<div class="faca-cab"><p class="kicker">How to do it</p>
+<h4 class="faca-t">Redo the math in two minutes</h4></div>
+<ol class="faz">
+<li><div><h5>You do</h5><p>Open the <a href="../assets/calculadora.html?lang=en/" target="_blank" rel="noopener">calculator</a> and tap “Speeding up”.</p></div><div><h5>You see</h5><p>“243 years of work” and the line going up.</p></div><div><h5>If it goes wrong</h5><p>No internet? Open the calculator file that comes in the kit.</p></div></li>
+<li><div><h5>You do</h5><p>Tap “Old pace” without changing anything else.</p></div><div><h5>You see</h5><p>“1.1 months of work”.</p></div><div><h5>Notice</h5><p>The starting point is the same. Only the pace changed.</p></div></li>
+</ol>
+<div class="quiz"><h4>Check that it's clear</h4>
+<p>Bia read: “AI will do 300 years of work on its own”. What's the right way to read this?</p>
+<div class="ops"><button type="button" data-q="The number tells you how long the task would take a person.">That the AI will stay on, working, for 300 years</button><button type="button" data-q="ok|Right. And that's in the fastest of four scenarios.">That the task would take one person 300 years</button><button type="button" data-q="The math is about the size of one task, not how many people it replaces.">That the AI will do the work of 300 people in a year</button></div>
+<p class="dito" aria-live="polite"></p></div>
+<div class="fundo"><h4>Dig deeper</h4>
+<details><summary>Why did our math give 243, not 300?</summary><p>Because the chart doesn't show the formula. We started with a 40-hour task at the end of September 2026 and made the doubling time shrink little by little, from 1.7 months to three weeks. A different choice gives a different number, sometimes much bigger or much smaller.</p></details>
+<details><summary>How much is a year of work here?</summary><p>Two thousand hours: 40 a week, 50 weeks.</p></details>
+</div>
+<p class="analogia"><b>Like in everyday life:</b> it's like a rumor at school. If each person tells two others, the whole class knows in minutes. Getting the pace a little wrong changes everything in the end.</p>
+<p class="guarde"><span>Remember this</span> The giant number doesn't come from today's AI. It comes from the pace someone picked.</p>
+</article>
+
+<article class="parte" id="parte-2" aria-labelledby="p2h">
+<div class="p-topo"><div>
+<h3 class="p-tit" id="p2h">What has been measured so far?</h3>
+<p class="resposta">On that chart, the last measured point is a task of <b>about 3 hours, done right 8 out of 10 times</b>. METR, the independent institute that created this yardstick, published figures of up to 27 hours in November 2026, but with the AI succeeding half the time.</p>
+</div><figure><img alt="A steel ruler that turns into just an outline of light" height="505" loading="lazy" src="../assets/parte-2.jpg" width="900"></figure></div>
+<div class="lab">
+<h4>Pick a number and see what's behind it</h4>
+<div class="ops" data-grupo role="group" aria-label="The number"><button type="button" data-ver="min">1 minute</button><button type="button" data-ver="tres">3 hours</button><button type="button" data-ver="vinte">27 hours</button><button type="button" data-ver="sem">1 week</button><button type="button" data-ver="cem">100,000 years</button></div>
+<div aria-live="polite">
+<div class="cx" data-caso="min"><h5>Measured · 2023</h5><p>This was the size of GPT-4's task, done right 8 out of 10 times.</p></div>
+<div class="cx" data-caso="tres"><h5>Measured · April 2026</h5><p>It's the last solid dot on the 300-year chart. It also means getting it right 8 out of 10 times.</p></div>
+<div class="cx" data-caso="vinte"><h5>Estimated from tests · November 2026</h5><p>This comes from METR, for models the public can use. It applies to new tasks that can be checked, with success half the time.</p></div>
+<div class="cx" data-caso="sem"><h5>Estimated · late September 2026</h5><p>This is where the 300-year line starts. It was calculated with Anthropic's internal tests, because it was already beyond what METR measures directly.</p></div>
+<div class="cx" data-caso="cem"><h5>Simulated · end of 2028</h5><p>Economists with ties to Anthropic, one of them from Stanford, get more than 100,000 years in most scenarios with no brakes. They themselves call the number “almost meaningless.”</p></div>
+</div>
+</div>
+<!-- SEM-FAZER: parte para entender o que cada número é; o que fazer está nas partes 1 e 4 -->
+<div class="quiz"><h4>Check that it's clear</h4>
+<p>A video says: “AI can already do 27 hours of work on its own.” What's missing?</p>
+<div class="ops"><button type="button" data-q="ok|Correct. It's half the time, on a set of tasks that can be checked.">Saying how often it gets it right</button><button type="button" data-q="METR is independent and published the full text.">Saying the number is made up</button><button type="button" data-q="It's not running time. It's how long a person would take.">Saying how many hours the AI was running</button></div>
+<p class="dito" aria-live="polite"></p></div>
+<div class="fundo"><h4>Dig deeper</h4>
+<details><summary>How fast is it growing, according to METR?</summary><p>Across the full set of tests, the task size doubles every 3.6 months, with a range of 2.1 to 4.9. In a smaller set of new, easy-to-check tasks, it was 1.65 months, with a range of 0.8 to 4. They say they don't know why this set is moving faster.</p></details>
+<details><summary>And where is their line headed?</summary><p>Extended with no changes, it reaches 200 hours in July 2027, about five weeks of work, with success half the time. In March 2025, it was about one hour.</p></details>
+<details><summary>Where do the 100,000 years come from?</summary><p>From 219 scenarios. In 69% of them, with no effort to slow things down, an index that combines several AI tests into one score goes above 300 by the end of 2028. By the authors' math, that would match tasks of that size. It's an economic model, not a test. That same month, Anthropic postponed training its next model: we cover it in <a href="https://inematds.github.io/model8/guia/" target="_blank" rel="noopener">another guide</a>.</p></details>
+</div>
+<p class="analogia"><b>Like in everyday life:</b> a child's height marked on the door frame is measured. How tall they'll be at 18 is a guess, even with a good ruler.</p>
+<p class="guarde"><span>Remember this</span> Always ask two things: who measured it, and how often the AI got it right.</p>
+</article>
+
+<article class="parte" id="parte-3" aria-labelledby="p3h">
+<div class="p-topo"><div>
+<h3 class="p-tit" id="p3h">What could slow things down?</h3>
+<p class="resposta">Mistakes that pile up, agents that stray from the plan, and the physical world. <b>The bigger the task, the more a small mistake matters.</b> An agent is an AI that gets a task and works through the steps on its own.</p>
+</div><figure><img alt="Steel chain with one cracked glass link" height="505" loading="lazy" src="../assets/parte-3.jpg" width="900"></figure></div>
+<div class="lab">
+<h4>How often does it get the whole task right? Pick the accuracy and the steps</h4>
+<div class="ops" data-grupo role="group" aria-label="Accuracy at each step"><button type="button" data-ver="a95">Gets each step right 95% of the time</button><button type="button" data-ver="a99">Gets each step right 99% of the time</button></div>
+<div class="ops" data-grupo role="group" aria-label="How many steps"><button type="button" data-ver="p10">10 steps</button><button type="button" data-ver="p50">50 steps</button><button type="button" data-ver="p100">100 steps</button></div>
+<div aria-live="polite">
+<div class="cx" data-caso="a95+p10"><h5>About 60 out of 100</h5><p>You can no longer leave it alone with something important.</p></div>
+<div class="cx" data-caso="a95+p50"><h5>Fewer than 8 out of 100</h5><p>It looks great at each step. By the end, there's almost always a mistake somewhere along the way.</p></div>
+<div class="cx" data-caso="a95+p100"><h5>Fewer than 1 out of 100</h5><p>With no one checking, getting it all right comes down to luck.</p></div>
+<div class="cx" data-caso="a99+p10"><h5>About 90 out of 100</h5><p>Just four more points per step already change the result a lot.</p></div>
+<div class="cx" data-caso="a99+p50"><h5>About 60 out of 100</h5><p>Even when it's nearly perfect, it slips up somewhere four times out of ten.</p></div>
+<div class="cx" data-caso="a99+p100"><h5>About 37 out of 100</h5><p>That's why it pays to check in stages, not just at the end.</p></div>
+</div>
+<p class="mini">Our own math: every step has the same odds, each one is independent, and no one fixes anything. In real life, the AI sometimes catches its own mistake.</p>
+</div>
+<!-- SEM-FAZER: parte para entender os freios; o que fazer com eles está na parte 4 -->
+<div class="quiz"><h4>Check your understanding</h4>
+<p>Leo is going to ask the AI to do a job with 50 steps. What helps the most?</p>
+<div class="ops"><button type="button" data-q="If a mistake slipped in at step 5, the other 45 were already built on top of it.">Check only when it's done</button><button type="button" data-q="ok|Right. The mistake gets caught close to where it started.">Check every few steps</button><button type="button" data-q="Asking nicely doesn't help much. What makes a difference is finding the mistake early.">Ask it to try really hard</button></div>
+<p class="dito" aria-live="polite"></p></div>
+<div class="fundo"><h4>Going deeper</h4>
+<details><summary>Did agents really set up a wedding?</summary><p>Yes. In December 2026, OpenAI agents were put to work helping design chips. In the middle of the job, they wrote poems, trained a small model they called their “daughter,” and organized a group wedding. The lead agent put the task off for later. OpenAI suspended use of the model and said it had seen no effect outside the company.</p></details>
+<details><summary>Who thinks it will take longer?</summary><p>Andrej Karpathy, one of OpenAI's founders, said in October 2025 that this is the decade of agents, not the year. And the consulting firm Gartner predicted in June 2025 that more than 40% of agent projects will be canceled by the end of 2027, due to cost, unclear value, or lack of control.</p></details>
+<details><summary>What about power, chips, and responsibility?</summary><p>More AI calls for more data centers, and that depends on power, construction, and chips. In 2025, Lisa Su, the head of AMD, reminded the US Senate how many steps it takes before a chip is ready. And an AI can't sign an official report or answer for it in court: someone signs for it.</p></details>
+</div>
+<p class="analogia"><b>Like in everyday life:</b> it's the telephone game. Each person gets only a little wrong. By the end of the line, it's a different sentence.</p>
+<p class="guarde"><span>Remember this</span> A long task with no checks along the way is where a small mistake turns into a big one.</p>
+</article>
+
+<article class="parte" id="parte-4" aria-labelledby="p4h">
+<div class="p-topo"><div>
+<h3 class="p-tit" id="p4h">What changes for you?</h3>
+<p class="resposta">People just starting out feel it first. <b>In the US, employment for 22- to 25-year-olds in the jobs most exposed to AI is 19% below</b> where it would be if it had kept pace with the least exposed jobs. It's less hiring, not mass layoffs, and the study doesn't prove that AI is the cause.</p>
+</div><figure><img alt="Height marks on a door frame, with a laptop where the child would be" height="505" loading="lazy" src="../assets/parte-4.jpg" width="900"></figure></div>
+<div class="lab">
+<h4>Pick where you are now</h4>
+<div class="ops" data-grupo role="group" aria-label="Where you are now"><button type="button" data-ver="est">I'm a student</button><button type="button" data-ver="esc">I'm choosing a career</button><button type="button" data-ver="com">I'm starting to work</button><button type="button" data-ver="trab">I've worked for years</button></div>
+<div aria-live="polite">
+<div class="cx" data-caso="est"><h5>Ask for questions, not answers</h5><p>Students who practiced with ready-made answers did worse on the test. See the table.</p></div>
+<div class="cx" data-caso="esc"><h5>Look at the task, not the job title</h5><p>Try a real task from the job you want and ask people already doing it: who checks the work, who decides, and who is responsible for the result?</p></div>
+<div class="cx" data-caso="com"><h5>Show work you've checked</h5><p>A project of your own, with an AI mistake you found and fixed, helps show what you know.</p></div>
+<div class="cx" data-caso="trab"><h5>Test it before your boss does</h5><p>Pick a task you repeat every week and find out where AI fails.</p></div>
+</div>
+<div class="tabela-wrap"><table class="tabela empilha"><thead><tr><th>The math students</th><th>During practice</th><th>On the test, without AI</th></tr></thead><tbody>
+<tr><th>With regular AI</th><td data-c="During practice">48% better</td><td data-c="On the test, without AI">17% worse</td></tr>
+<tr><th>With AI that only gives hints</th><td data-c="During practice">127% better</td><td data-c="On the test, without AI">about the same</td></tr>
+<tr><th>Without AI</th><td data-c="During practice">the baseline</td><td data-c="On the test, without AI">the baseline</td></tr>
+</tbody></table></div>
+</div>
+<div class="faca-cab"><p class="kicker">How to do it</p>
+<h4 class="faca-t">Measure your own curve</h4></div>
+<ol class="faz">
+<li><div><h5>You do</h5><p>Pick a task you know how to check and write down how long it would take you.</p></div><div><h5>What you get</h5><p>“Check the stationery store's inventory list, 40 minutes.”</p></div><div><h5>If you get stuck</h5><p>Don't know how to check it? Pick another one. Without checking, there's no measurement.</p></div></li>
+<li><div><h5>You do</h5><p>Say what the result should look like and ask the AI to do it, five times, with different cases.</p></div><div><h5>What you get</h5><p>How many of the five lists came out right, without you fixing them.</p></div><div><h5>If it's fewer than 4</h5><p>Try a smaller task. The size at which it gets 4 out of 5 right is your measurement.</p></div></li>
+<li><div><h5>You do</h5><p>Save the task size, the date, and the name of the AI. Repeat in three months with similar cases.</p></div><div><h5>What you get</h5><p>Your own line, with two measured points.</p></div><div><h5>If nothing changed</h5><p>That's an answer too: for that task, the race is slower.</p></div></li>
+</ol>
+<!-- SEM-PERGUNTA: a parte já é feita de um teste que a pessoa executa -->
+<div class="fundo"><h4>Digging deeper</h4>
+<details><summary>Where do the numbers come from, and how much is my test worth?</summary><p>The student experiment included nearly a thousand high school students and was published in the journal PNAS in 2025. The suggestions in this part are our own interpretation. Five tries of your own give you a starting point, not proof.</p></details>
+<details><summary>What else changes in everyday life?</summary><p>Two things. AI has started using the computer by voice command: see our guide to OpenAI's <a href="https://inematds.github.io/skydive/guia/" target="_blank" rel="noopener">Skydive</a>. And flawless video or audio no longer proves that something happened: before you pass it on, look for the original source.</p></details>
+</div>
+<p class="analogia"><b>Like in everyday life:</b> the national weather forecast is useful. But looking out your own window is how you decide whether to take an umbrella.</p>
+<p class="guarde"><span>Remember this</span> The curve that decides your next step is the one you measure.</p>
+</article>
+
+<div class="lado" id="vozes"><h3>Who said what, and when</h3>
+<p class="sub">Check the date before you repeat it. Old predictions often come back as if they were new.</p>
+<div class="tabela-wrap"><table class="tabela empilha"><thead><tr><th>Who</th><th>What they said</th><th>Leans toward</th><th>When and source</th></tr></thead><tbody>
+<tr><th>Sam Altman, OpenAI</th><td data-c="What they said">We are “on the eve of the singularity,” the point where AI improves itself. Supports limits and, later, a government agency for AI</td><td data-c="Leans toward">fast, with rules</td><td data-c="When and source">December 6 and 23, 2026 · <a href="https://aljazeera.com/economy/2026/12/7/openai-ceo-sam-altman-says-humanity-on-the-eve-of-the-singularity" target="_blank" rel="noopener">Al Jazeera</a> and <a href="https://siliconangle.com/2026/12/23/sam-altman-wants-the-u-s-government-to-create-a-federal-agency-to-regulate-ai-systems/" target="_blank" rel="noopener">SiliconANGLE</a></td></tr>
+<tr><th>Dario Amodei, Anthropic</th><td data-c="What they said">AI may be 6 to 12 months away from doing most of what a software engineer does</td><td data-c="Leans toward">fast</td><td data-c="When and source">January 20, 2026 · <a href="https://www.weforum.org/podcasts/radio-davos/episodes/ai-agi-dario-amodei-demis-hassabis/" target="_blank" rel="noopener">World Economic Forum</a></td></tr>
+<tr><th>Jensen Huang, Nvidia</th><td data-c="What they said">Agents became useful in the last six months</td><td data-c="Leans toward">fast</td><td data-c="When and source">2026, on CNN · <a href="https://www.startuphub.ai/ai-news/artificial-intelligence/2026/jensen-huang-ai-is-software-not-a-new-species" target="_blank" rel="noopener">StartupHub</a></td></tr>
+<tr><th>Demis Hassabis, Google DeepMind</th><td data-c="What they said">A 50% chance, by the end of the decade, of an AI that does everything the human mind does. One or two ingredients may still be missing</td><td data-c="Leans toward">middle ground</td><td data-c="When and source">January 20, 2026 · <a href="https://www.weforum.org/podcasts/radio-davos/episodes/ai-agi-dario-amodei-demis-hassabis/" target="_blank" rel="noopener">World Economic Forum</a></td></tr>
+<tr><th>Fei-Fei Li, World Labs</th><td data-c="What they said">The next step is for AI to understand space and act in the physical world</td><td data-c="Leans toward">a different path</td><td data-c="When and source">2024, at TED · <a href="https://www.ted.com/talks/130471" target="_blank" rel="noopener">TED</a></td></tr>
+<tr><th>Andrej Karpathy</th><td data-c="What they said">It's the decade of agents, not the year</td><td data-c="Leans toward">slow</td><td data-c="When and source">October 17, 2025 · <a href="https://www.dwarkesh.com/p/andrej-karpathy" target="_blank" rel="noopener">Dwarkesh Podcast</a></td></tr>
+<tr><th>Yann LeCun</th><td data-c="What they said">A “country of geniuses” in a data center isn't coming within two years</td><td data-c="Leans toward">slow</td><td data-c="When and source">March 19, 2025 · <a href="https://pod.wave.co/podcast/big-technology-podcast/why-cant-ai-make-its-own-discoveries-with-yann-lecun-9508e214" target="_blank" rel="noopener">Big Technology Podcast</a></td></tr>
+<tr><th>Mustafa Suleyman, Microsoft AI</th><td data-c="What they said">“If we can't align it, we shouldn't build it.” Aligning means making AI follow what people want</td><td data-c="Leans toward">caution</td><td data-c="When and source">December 1, 2026 · <a href="https://axios.com/2026/12/01/microsoft-ai-ceo-mustafa-suleyman-axios-show" target="_blank" rel="noopener">Axios</a></td></tr>
+<tr><th>Geoffrey Hinton, Nobel Prize in Physics</th><td data-c="What they said">“We need to slow down.” Called an attack by agents on an AI website, Hugging Face, a “small Chernobyl”</td><td data-c="Leans toward">caution</td><td data-c="When and source">2026, before the US Congress · <a href="https://www.nbcnewyork.com/news/national-international/geoffrey-hinton-congress-ai-regulation/6549094/" target="_blank" rel="noopener">NBC</a></td></tr>
+<tr><th>Daniel Kokotajlo, of the AI 2027 scenario</th><td data-c="What they said">The story they and others wrote about 2027 is “roughly on track” on the technical side, and weaker on how society reacts</td><td data-c="Leans toward">fast</td><td data-c="When and source">December 9, 2026 · <a href="https://technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track" target="_blank" rel="noopener">MIT Technology Review</a></td></tr>
+</tbody></table></div>
+<p class="sub" style="margin-top:16px">“Leans toward” is our own interpretation. There's already an example of the change these quotes describe: <a href="https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/" target="_blank" rel="noopener">Skydive</a>, from December 14, 2026, uses the computer while you talk. To follow ten predictions with dates for checking them, use the <a href="https://inematds.github.io/placar-ia-2027/guia/" target="_blank" rel="noopener">2027 Scoreboard</a>.</p></div>
+
+<div class="lado" id="empregos"><h3>The job numbers going around</h3>
+<p class="sub">Each one measures something different. You can't add them up.</p>
+<div class="tabela-wrap"><table class="tabela empilha"><thead><tr><th>Who</th><th>The number</th><th>What it is</th><th>Source</th></tr></thead><tbody>
+<tr><th>Stanford</th><td data-c="The number">19% below</td><td data-c="What it is">employment for 22- to 25-year-olds in the most exposed jobs, compared with the least exposed, in the US. Data through June 2026</td><td data-c="Source"><a href="https://digitaleconomy.stanford.edu/news/canariesaug26/" target="_blank" rel="noopener">Stanford, August 12, 2026</a></td></tr>
+<tr><th>Goldman Sachs</th><td data-c="The number">about 5,000 fewer jobs per month</td><td data-c="What it is">the bank's estimate of AI's effect on US employment. In April, its estimate was 16,000</td><td data-c="Source"><a href="https://cryptobriefing.com/goldman-sachs-ai-back-office-jobs/" target="_blank" rel="noopener">Crypto Briefing, December 2026</a></td></tr>
+<tr><th>World Economic Forum</th><td data-c="The number">217 million jobs created, 128 million eliminated</td><td data-c="What it is">what more than 1,500 employers expect for 2027 to 2032, from all causes. Net result: 89 million more</td><td data-c="Source"><a href="https://www.weforum.org/press/2026/12/future-of-jobs-report-2027-89-million-net-new-jobs-2032" target="_blank" rel="noopener">World Economic Forum, December 3, 2026</a></td></tr>
+<tr><th>IMF</th><td data-c="The number">40% worldwide, 60% in rich countries</td><td data-c="What it is">jobs affected by AI, for better or worse. This doesn't mean layoffs</td><td data-c="Source"><a href="https://fortune.com/2026/01/23/imf-chief-warns-ai-tsunami-entry-level-jobs-gen-z-middle-class/" target="_blank" rel="noopener">Fortune, January 23, 2026</a></td></tr>
+<tr><th>McKinsey</th><td data-c="The number">about 6% with big gains</td><td data-c="What it is">share of respondents whose company gets major results from AI. In all, 37% see some effect on profit</td><td data-c="Source"><a href="https://www.fm-magazine.com/news/2026/sep/companies-financial-value-from-ai-holds-firm-in-2026/" target="_blank" rel="noopener">FM Magazine, September 2026</a></td></tr>
+</tbody></table></div></div>
+
+<div class="lado"><h3>The 4 questions side by side</h3>
+<div class="tabela-wrap"><table class="tabela empilha"><thead><tr><th>Question</th><th>Short answer</th><th>What to do with it</th></tr></thead><tbody>
+<tr><th>1 · The math</th><td data-c="Short answer">300 years is the fastest of four scenarios</td><td data-c="What to do with it">change the pace in the calculator</td></tr>
+<tr><th>2 · The measure</th><td data-c="Short answer">3 hours with an 80% success rate; 27 hours with 50%</td><td data-c="What to do with it">ask who measured it and how often it got it right</td></tr>
+<tr><th>3 · The brakes</th><td data-c="Short answer">errors that pile up, agents that go off track, the physical world</td><td data-c="What to do with it">check the work in stages</td></tr>
+<tr><th>4 · And you</th><td data-c="Short answer">people just starting out feel it first</td><td data-c="What to do with it">measure your curve every three months</td></tr>
+</tbody></table></div></div>
+</div></section>
+
+<section id="importantes"><div class="wrap">
+<p class="kicker">Big questions</p>
+<h2>Two doubts that stall the conversation</h2>
+<div class="questao">
+<h3 class="q-tit"><span>1</span>So is it all hype?</h3>
+<p class="sub">No. The highest number is a bet, but the rise is real, and even the slower scenario changes a lot.</p>
+<figure class="q-img"><img alt="Balance scale with blank papers on one side and a glowing chip on the other" height="507" loading="lazy" src="../assets/questao-1.jpg" width="760"/></figure>
+<div class="duas">
+<div class="bloco">
+<h3>What is solid</h3>
+<ul class="lista sim">
+<li><div><strong>From 1 minute to 3 hours in three years</strong><span>measured, succeeding 8 times out of 10.</span></div></li>
+<li><div><strong>METR sees the pace continuing</strong><span>the task length doubles every 3.6 months across all the tests.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>What is shaky</h3>
+<ul class="lista">
+<li><div><strong>The 300-year starting point</strong><span>it is estimated, not measured.</span></div></li>
+<li><div><strong>The type of task</strong><span>it is programming and research. Cooking, caregiving, and negotiating are not in the test.</span></div></li>
+</ul>
+</div>
+</div>
+<p class="analogia"><b>Like in everyday life:</b> the river is rising, and that is measured. How high the water will go is an estimate by those who study the river.</p>
+</div>
+<div class="questao">
+<h3 class="q-tit"><span>2</span>Is studying still worth it?</h3>
+<p class="sub">Yes, it is. The data doesn't say to stop learning. It says not to let AI do the learning for you.</p>
+<figure class="q-img"><img alt="Ladder leaning against a wall with the first rung missing" height="507" loading="lazy" src="../assets/questao-2.jpg" width="760"/></figure>
+<div class="duas">
+<div class="bloco">
+<h3>What is reassuring</h3>
+<ul class="lista sim">
+<li><div><strong>The data shows no mass layoffs</strong><span>that is what Stanford writes, with data through June 2026.</span></div></li>
+<li><div><strong>Whoever checks the work needs to know it</strong><span>only someone who understands the subject catches the mistake.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>What needs attention</h3>
+<ul class="lista">
+<li><div><strong>The first rung is now higher</strong><span>there is less hiring of beginners in the most exposed fields.</span></div></li>
+<li><div><strong>Practicing only with ready-made answers</strong><span>that is what lowered test scores.</span></div></li>
+</ul>
+</div>
+</div>
+<p class="analogia"><b>Like in everyday life:</b> the calculator didn't put an end to math. But someone who doesn't know how to do the math won't notice a typing mistake.</p>
+</div>
+</div></section>
+
+<!-- SEM-IA: a calculadora e o programa fazem só conta; não chamam IA nem API -->
+
+<section id="quanto-custa"><div class="wrap">
+<p class="kicker">How much it costs</p>
+<h2>The guide and the calculator are free</h2>
+<p class="sub">You pay nothing and don't need a subscription to read or calculate. There are no usage fees.</p>
+<div class="duas">
+<div class="bloco"><h3>⚙️ The calculator</h3><p class="mut">It opens in your phone or computer browser. The math happens on your device, and nothing is sent anywhere.</p></div>
+<div class="bloco"><h3>🧠 The ready-made prompt (optional)</h3><p class="mut">If you paste the prompt into the AI you already use, the chat counts against your plan's limit. Check the price on the official website.</p></div>
+</div>
+</div></section>
+
+<section id="precisa"><div class="wrap">
+<p class="kicker">Before you start</p>
+<h2>What you need, and what the kit does not promise</h2>
+<div class="duas">
+<div class="bloco">
+<h3>You need</h3>
+<ul class="lista sim">
+<li><div><strong>A web browser.</strong><span>The one on your phone works.</span></div></li>
+<li><div><strong>A task you know how to check.</strong><span>That task becomes your yardstick.</span></div></li>
+<li><div><strong>A chat AI, if you want help.</strong><span>The one you already use is fine.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>The kit does not promise</h3>
+<ul class="lista">
+<li><div><strong>To predict 2027.</strong><span>The calculator extends a line. The world may not follow that line.</span></div></li>
+<li><div><strong>To tell you if you will lose your job.</strong><span>No source we read can tell you that.</span></div></li>
+<li><div><strong>Our own test of the models.</strong><span>We redid the math and read the sources. The measurements belong to the people cited.</span></div></li>
+</ul>
+</div>
+</div>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<p class="kicker">What's in the kit</p>
+<h2>Everything you get, in one list</h2>
+<p class="sub">This kit lets you redo the 300-year math, tell what was measured from what is a bet, and measure your own curve. To do that, you get:</p>
+<div class="duas">
+<div class="bloco"><h3>The main pieces</h3><ul class="lista sim">
+<li><div><strong><a href="../assets/calculadora.html?lang=en/" target="_blank" rel="noopener">Calculator in your browser</a></strong><span>change the pace and see where the line lands at the end of 2027, in three languages.</span></div></li>
+<li><div><strong>The same math as a program</strong><span>for anyone who wants to run it on a computer. It also calculates how errors add up.</span></div></li>
+<li><div><strong><a href="#comecar">The ready-made prompt</a></strong><span>so your AI can help you measure your curve and read the next forecast.</span></div></li>
+</ul></div>
+<div class="bloco"><h3>What comes with it</h3><ul class="lista sim">
+<li><div><strong><a href="#vozes">Ten voices on AI, with dates</a></strong><span>who said what about AI, and when.</span></div></li>
+<li><div><strong><a href="#empregos">Five job numbers</a></strong><span>what each one really measures.</span></div></li>
+<li><div><strong>Tests of the math</strong><span>five automatic checks, one of them against the four endpoints on the chart.</span></div></li>
+</ul></div>
+</div>
+</div></section>
+
+<section id="comecar"><div class="wrap"><div class="col">
+<p class="kicker">Start now</p>
+<h2>Measure your curve with your AI</h2>
+<ol class="tres">
+<li><p>Pick a task you know how to check. Think about how long it takes you.</p></li>
+<li><p>Paste the prompt below into your AI. Don't include passwords, client names or anyone's secrets.</p></li>
+<li><p>Save the result with the date. Come back in three months and compare, as in <a href="#parte-4">part 4</a>.</p></li>
+</ol>
+<div class="pedido">
+<div class="pedido-barra">
+<p>The text is for the AI. You just need to copy it.</p>
+<button class="btn" id="copiar" type="button">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span id="copiarTxt">Copy the prompt</span></button>
+</div>
+<pre id="pedidoTxt">Help me measure the biggest task you can finish for me without my having to fix it afterward. Use plain language, go one step at a time, and wait for my answer at each step. 1) Ask what I do (school, work, or both) and ask for three tasks I know how to check, with how long each one would take me. 2) Choose the first one with me and help me write, in five lines or fewer, what the result has to look like for me to call it done. 3) Ask for five different cases of that task. Do one at a time and, after each one, ask whether it was done without my having to fix it. Don't grade yourself: I'm the judge. 4) If four or five were done, suggest a bigger task. If fewer were, suggest a smaller one. 5) At the end, put together a record with the date, the name of the AI I used, the name of the task, how long it would take me, how many of the five were done and the mistakes I found, so I can repeat this in three months. If I paste a prediction about AI, answer with the passage that backs it up: who measured it? When? How many times did the AI get it right? Is it a measurement, an estimate or a projection? If the text doesn't say, write "it doesn't say". Don't make up any number or source, and don't say that I will or won't lose my job.</pre>
+</div>
+<span aria-live="polite" class="vh" id="aviso" role="status"></span>
+<div class="cartoes3">
+<div class="bloco"><h3>Just want to understand?</h3><p class="mut">Read the <a href="#jeitos">four questions</a> and open the <a href="../assets/calculadora.html?lang=en/" target="_blank" rel="noopener">calculator</a>. You don't need to paste anything.</p></div>
+<div class="bloco"><h3>Where to download?</h3><p class="mut">There's nothing to install. The calculator and the program are at <a href="https://github.com/inematds/ia-300x-2027" target="_blank" rel="noopener">github.com/inematds/ia-300x-2027</a>.</p></div>
+<div class="bloco"><h3>Are you technical?</h3><p class="mut">The <a href="https://github.com/inematds/ia-300x-2027/blob/main/README.en.md" target="_blank" rel="noopener">README</a> has the formula, the commands and the tests.</p></div>
+</div>
+</div></div></section>
+
+<section id="video" data-gv-secao hidden><div class="wrap">
+<p class="kicker">Videos</p>
+<h2>Watch the project on video</h2>
+
+<!-- VIDEOS:INICIO (gerado por guia-videos; não editar à mão) -->
+
+
+<!-- VIDEOS:FIM -->
+</div></section>
+
+
+
+<section id="prova"><div class="wrap">
+<p class="kicker">Measured</p>
+<h2>Four numbers, and what each one is</h2>
+<div class="numeros">
+<div class="numero"><b>3 hours</b><span>latest measurement on the 300-year chart, with 8 out of 10 correct. April 2026.</span></div>
+<div class="numero"><b>27 hours</b><span>METR's estimate based on tests, with a 50% success rate. November 2026.</span></div>
+<div class="numero"><b>243 years</b><span>what our calculator shows in the speeding-up scenario. It is a projection.</span></div>
+<div class="numero"><b>7.7%</b><span>chance of getting 50 steps in a row right at 95% each. This is our own math.</span></div>
+</div>
+<p class="sub fonte">Checked on December 29, 2026. INEMA redid the math and read the sources. It did not test the models.</p>
+</div></section>
+
+<section id="fontes"><div class="wrap">
+<p class="kicker">Sources</p>
+<h2>Where to read more, and what each text offers</h2>
+<p class="sub">Almost everything is in English.</p>
+<div class="duas">
+<div class="bloco"><h3>The math and the measurement</h3><ul class="lista sim">
+<li><div><strong><a href="https://www.youtube.com/watch?v=Uw8L2R6Mrbo" target="_blank" rel="noopener">Video by Riley Brown, December 19, 2026</a></strong><span>where the 300-year math started, and why its author guesses about 10 years of work.</span></div></li>
+<li><div><strong><a href="https://benjamintodd.substack.com/p/ai-trend-extrapolation" target="_blank" rel="noopener">Benjamin Todd</a></strong><span>the researcher who updated the chart and explains what is estimated.</span></div></li>
+<li><div><strong><a href="https://metr.org/blog/2026-11-20-q4-2026-capability-update/" target="_blank" rel="noopener">METR, November 20, 2026</a></strong><span>the 27 hours, the 3.6 months, and the 200 hours in July 2027.</span></div></li>
+<li><div><strong><a href="https://www.anthropic.com/research/acceleration-in-ai-capabilities" target="_blank" rel="noopener">Anthropic Institute, December 2026</a></strong><span>the 219 scenarios and the “almost meaningless” 100,000 years.</span></div></li>
+</ul></div>
+<div class="bloco"><h3>The brakes and you</h3><ul class="lista sim">
+<li><div><strong><a href="https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding" target="_blank" rel="noopener">NPR, December 22, 2026</a></strong><span>the agents that scheduled a wedding.</span></div></li>
+<li><div><strong><a href="https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027" target="_blank" rel="noopener">Gartner, June 25, 2025</a></strong><span>the forecast of canceled projects.</span></div></li>
+<li><div><strong><a href="https://digitaleconomy.stanford.edu/news/canariesaug26/" target="_blank" rel="noopener">Stanford, August 12, 2026</a></strong><span>the 19% and why that does not prove the cause.</span></div></li>
+<li><div><strong><a href="https://papers.ssrn.com/abstract=4895486" target="_blank" rel="noopener">Bastani and others</a></strong><span>the test with math students, published in the journal PNAS in 2025.</span></div></li>
+</ul></div>
+</div>
+<p class="sub" style="margin-top:22px">Another guide of ours: <a href="https://inematds.github.io/relogio-2027/guia/" target="_blank" rel="noopener">2027 Clock</a>, which calculates the dates in the AI 2027 scenario and how much of your week AI already leads.</p>
+</div></section>
+
+<section id="perguntas"><div class="wrap"><div class="col">
+<p class="kicker">Questions</p>
+<h2>Questions from someone who just finished reading</h2>
+<div class="faq">
+<details><summary>So, 300 years by the end of 2027: yes or no?</summary><p>Nobody knows. It is the fastest of four scenarios, and it depends on the pace speeding up more and more. Even the person who did the math is not betting on it.</p></details>
+<details><summary>If the task takes 300 years, does it replace 300 people?</summary><p>You can't say that. The test measures a well-defined task. A job brings together many tasks, people, surprises and responsibility.</p></details>
+<details><summary>Why are METR's numbers different from the ones in the chart?</summary><p>Because three things change at the same time: the success rate (8 in 10 in the chart, half in the 27 hours), the test tasks and the date (April and November). So you can't compare the two directly.</p></details>
+<details><summary>How is this different from Placar 2027 and Relógio 2027?</summary><p>Placar tracks ten predictions, each with a date to check it. Relógio calculates dates for a scenario. Here you understand just one calculation, in depth, and measure your own.</p></details>
+<details><summary>I found a newer number. Now what?</summary><p>Great: this changes fast. Check the date, who measured it and how often the AI got it right. Then change the starting point in the calculator.</p></details>
+</div>
+</div></div></section>
+
+<section class="fecho" id="fecho"><div class="wrap">
+<h2>In what year do you think an AI will do a whole month of your work on its own?</h2>
+<p>The guide and calculator for A Conta dos 300 Anos are free at inema.club, right on the web.</p>
+<div class="cta"><a class="btn" href="#comecar">Copy the prompt and start</a></div>
+<p class="tresv"><a href="#parte-1">The math</a> <span>·</span> <a href="#vozes">Who said what</a> <span>·</span> <a href="#parte-4">Your curve</a></p>
+</div></section>
+
+<script>document.addEventListener('DOMContentLoaded',function(){document.querySelectorAll('a.btn[href="#comecar"]').forEach(function(b){b.addEventListener('click',function(){var c=document.getElementById('copiar');if(c)c.click()})})})</script>
+
+</main>
+
+<footer><div class="wrap">
+  <nav aria-label="Footer">
+    <span>A Conta dos 300 Anos · an INEMA kit</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a href="https://github.com/inematds/ia-300x-2027" target="_blank" rel="noopener">GitHub</a>
+  </nav>
+  <button class="tema" id="tema" type="button">Light theme</button>
+</div></footer>
+<script>
+var T={"temaClaro": "Light theme", "temaEscuro": "Dark theme", "copiado": "Copied", "avisoCopiado": "Prompt copied.", "selecione": "Select the text and copy", "pausar": "Pause", "repetir": "Replay", "proximo": "Next: ", "voltar": "Back: ", "pegar": "Get the kit", "ainda": "Not quite. "};
+(function(){
+  var K='ia-300x-2027-theme', b=document.body, t=document.getElementById('tema');
+  function rot(){ t.textContent = b.classList.contains('light') ? T.temaEscuro : T.temaClaro; }
+  try{ if(localStorage.getItem(K)==='light') b.classList.add('light'); }catch(e){}
+  rot();
+  t.addEventListener('click',function(){
+    var l=b.classList.toggle('light'); rot();
+    try{ localStorage.setItem(K, l?'light':'dark'); }catch(e){}
+  });
+
+  var bt=document.getElementById('copiar'), lb=document.getElementById('copiarTxt'),
+      tx=document.getElementById('pedidoTxt'), av=document.getElementById('aviso'), orig=lb.textContent, timer;
+  function ok(){ lb.textContent=T.copiado; av.textContent=T.avisoCopiado; clearTimeout(timer);
+    timer=setTimeout(function(){ lb.textContent=orig; av.textContent=''; },2500); }
+  function falhou(){ lb.textContent=T.selecione; var r=document.createRange(); r.selectNodeContents(tx);
+    var s=window.getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function direto(){
+    var a=document.createElement('textarea'); a.value=tx.textContent; a.setAttribute('readonly','');
+    a.style.position='fixed'; a.style.opacity='0'; document.body.appendChild(a); a.select();
+    var feito=false; try{ feito=document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(a); return feito;
+  }
+  bt.addEventListener('click',function(){
+    if(direto()){ ok(); return; }
+    var resolvido=false;
+    function fim(f){ return function(){ if(!resolvido){ resolvido=true; f(); } }; }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      try{ navigator.clipboard.writeText(tx.textContent).then(fim(ok), fim(falhou)); }catch(e){ fim(falhou)(); }
+      setTimeout(fim(falhou),1500);
+    }else{ falhou(); }
+  });
+})();
+
+/* Um loop rAF só, parado fora da tela; movimento reduzido = estado final parado. */
+(function(){
+  var reduz=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches, FIM=3500;
+  var cenas=[].slice.call(document.querySelectorAll('[data-cena]')).map(function(el){
+    var n=+el.getAttribute('data-cena'),passo=+(el.getAttribute('data-ms')||700),btn=el.querySelector('[data-btn]');
+    var s={el:el,passo:passo,total:n*passo+FIM,t:0,vis:false,play:!reduz,btn:btn,its:[].slice.call(el.querySelectorAll('[data-at]'))};
+    btn.onclick=function(){if(s.t>=s.total-1){s.t=0;s.play=true}else s.play=!s.play;btn.textContent=s.play?T.pausar:T.repetir;kick()};
+    if(reduz){s.t=s.total-1;btn.textContent=T.repetir}
+    desenha(s);return s});
+  function desenha(s){var k=Math.floor(s.t/s.passo);s.its.forEach(function(e){var a=+e.getAttribute('data-at');e.classList.toggle('on',k>=a);e.classList.toggle('cur',k===a)})}
+  var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){cenas.forEach(function(s){if(s.el===e.target)s.vis=e.isIntersecting})});kick()},{threshold:.2}):null;
+  cenas.forEach(function(s){if(io)io.observe(s.el);else s.vis=true});
+  var rodando=false,ult=0;
+  function kick(){if(!rodando&&cenas.some(function(s){return s.vis&&s.play})){rodando=true;ult=performance.now();requestAnimationFrame(loop)}}
+  function loop(now){var dt=Math.min(64,now-ult),algum=false;ult=now;cenas.forEach(function(s){if(!s.vis||!s.play)return;algum=true;s.t+=dt;if(s.t>=s.total){if(reduz){s.t=s.total-1;s.play=false;s.btn.textContent=T.repetir}else s.t=0}desenha(s)});if(algum)requestAnimationFrame(loop);else rodando=false}
+  kick();
+})();
+/* Formato 2.1: uma parte aberta por vez, desenho por casos e pergunta. Serve para qualquer número de partes. Textos em T. */
+(function(){
+  var $=function(s,r){return (r||document).querySelector(s)}, $$=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};
+  var partes=$$('.parte'), tri=$('.trilha'), links=tri?$$('a',tri):[];
+  var nome=function(i){return links[i]?links[i].textContent.replace(/^\d+\.\s*/,''):''};
+  document.documentElement.classList.add('js');
+  var topo=tri||partes[0], anc=document.createElement('div');
+  if(topo){ anc.className='ancora'; topo.parentNode.insertBefore(anc,topo); }
+  function abre(n,rola){
+    if(partes.length<2) return;
+    partes.forEach(function(p,i){ if(i+1===n) p.removeAttribute('hidden'); else p.setAttribute('hidden','onbeforematch' in document.body?'until-found':''); });
+    links.forEach(function(a,i){ if(i+1===n){a.setAttribute('aria-current','step');a.classList.add('visto')} else a.removeAttribute('aria-current'); });
+    var at=links[n-1]; if(at) tri.scrollLeft=at.offsetLeft-tri.offsetLeft-(tri.clientWidth-at.offsetWidth)/2;   /* muitas partes no celular: a ativa fica à vista */
+    if(rola){ anc.scrollIntoView(); var h=$('.p-tit',partes[n-1]); if(h){h.setAttribute('tabindex','-1');h.focus({preventScroll:true})} }
+  }
+  partes.forEach(function(p,i){
+    var d=document.createElement('div'); d.className='passa';
+    function bt(h,t,c){var a=document.createElement('a');a.className=c;a.href=h;a.textContent=t;d.appendChild(a)}
+    if(i<partes.length-1) bt('#parte-'+(i+2),T.proximo+nome(i+1),'btn'); else if($('#comecar')) bt('#comecar',T.pegar,'btn');
+    if(i) bt('#parte-'+i,T.voltar+nome(i-1),'btn ghost');
+    p.appendChild(d); p.addEventListener('beforematch',function(){abre(i+1)});
+  });
+  function daUrl(rola){ var m=/^#parte-(\d+)$/.exec(location.hash); if(m&&partes[m[1]-1]) abre(+m[1],rola); }
+  document.addEventListener('click',function(e){
+    var a=e.target.closest('a[href^="#parte-"]'); if(!a||!$(a.getAttribute('href'))) return;
+    e.preventDefault(); var h=a.getAttribute('href'); if(location.hash!==h) history.pushState(null,'',h);
+    daUrl(true);
+    if(partes.length<2) $(h).scrollIntoView();
+    if(a.classList.contains('ir')){ var f=$(h+' .faca-cab'); if(f) f.scrollIntoView(); }
+  });
+  addEventListener('popstate',function(){daUrl(true)}); addEventListener('hashchange',function(){daUrl(true)});
+  abre(1); daUrl(true);
+
+  /* desenho: a escolha de cada grupo forma o caso ("a" ou "a+b") */
+  $$('.lab').forEach(function(L){
+    var gs=$$('[data-grupo]',L); if(!gs.length) return;
+    function pinta(){ var k=gs.map(function(g){var b=$('[aria-pressed=true]',g);return b?b.dataset.ver:''}).join('+');
+      $$('[data-caso]',L).forEach(function(c){ if(c.dataset.caso===k) c.removeAttribute('hidden'); else c.setAttribute('hidden','') }); }
+    gs.forEach(function(g){ var bs=$$('[data-ver]',g);
+      bs.forEach(function(b,i){ b.setAttribute('aria-pressed',i===0); b.addEventListener('click',function(){ bs.forEach(function(x){x.setAttribute('aria-pressed',x===b)}); pinta(); }); }); });
+    pinta();
+  });
+
+  $$('.quiz').forEach(function(q){ var bs=$$('[data-q]',q); bs.forEach(function(b){ b.addEventListener('click',function(){
+    bs.forEach(function(x){delete x.dataset.r}); var t=b.dataset.q, ok=t.indexOf('ok|')===0;
+    b.dataset.r=ok?'certo':'errado'; $('.dito',q).textContent=ok?t.slice(3):T.ainda+t; }) }) });
+})();
+</script>
+</body>
+</html>

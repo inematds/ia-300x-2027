@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calculadora dos 300 anos</title>
+<style>
+:root{--bg:#0c0c10;--cx:#16161d;--ln:#2b2b36;--tx:#f4f4f6;--mu:#a9a9b6;--am:#FACC15;--vm:#ff6b6b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:17px/1.5 Sora,Montserrat,system-ui,sans-serif}
+.calc{max-width:980px;margin:0 auto;padding:24px 20px}.calc h1{font-size:clamp(24px,4vw,36px);line-height:1.15;margin:0 0 6px}.calc p{color:var(--mu);margin:0 0 18px}
+.g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:18px}.cx{background:var(--cx);border:1px solid var(--ln);border-radius:16px;padding:18px}
+label{display:block;font-weight:600;margin-bottom:16px}label output{float:right;color:var(--am)}input[type=range]{width:100%;accent-color:var(--am);height:28px}
+.bt{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}.bt button{background:transparent;color:var(--tx);border:1px solid var(--ln);border-radius:999px;padding:9px 14px;font:inherit;font-size:14px;cursor:pointer;min-height:44px}
+.bt button[aria-pressed=true]{background:var(--am);color:#0c0c10;border-color:var(--am);font-weight:700}
+.r{font-size:clamp(30px,5.4vw,52px);font-weight:800;color:var(--am);line-height:1.1;margin:2px 0 8px}.s{color:var(--mu);font-size:15px}.av{border-left:4px solid var(--vm);padding:2px 0 2px 12px;margin-top:14px;font-size:15px}
+svg{width:100%;height:auto;display:block;margin-top:10px}svg text{fill:var(--mu);font-size:15px;font-family:inherit}
+.lg{float:right;display:flex;gap:6px}.lg a{color:var(--mu);text-decoration:none;padding:8px 10px;border-radius:8px;font-size:14px;font-weight:700}.lg a[aria-current]{color:#0c0c10;background:var(--am)}:focus-visible{outline:3px solid var(--am);outline-offset:2px}@media(max-width:720px){.g{grid-template-columns:1fr}}
+</style></head><body>
+<main class="calc" id="calc"></main>
+<script>
+/* A mesma conta de kit/conta.py. Roda no navegador, sem internet e sem guardar nada. */
+const T={pt:{t:'Mude o ritmo e veja onde a linha chega',d:'O tamanho da maior tarefa que a IA faria sozinha no fim de 2027.',i:'Ponto de partida (estimado)',m:'Dobra a cada',f:'No fim, dobra a cada',me:'meses',h:'horas',h1:'hora',M:'meses de trabalho',M1:'mês de trabalho',A:'anos de trabalho',A1:'ano de trabalho',r:'No fim de 2027',c:['Ritmo antigo','Ritmo do meio','Ritmo recente','Acelerando'],v:'O último ponto medido do gráfico é uma tarefa de programação ou pesquisa de cerca de 3 horas, com 8 acertos em cada 10. O resto é estimativa e projeção.',n:'a tarefa dobra # vezes',e:['medido: 3 h','a sua conta'],loc:'pt-BR'},
+en:{t:'Change the pace and see where the line ends',d:'How big a task could AI do on its own at the end of 2027?',i:'Starting point (estimated)',m:'Doubles every',f:'By the end, doubles every',me:'months',h:'hours',h1:'hour',M:'months of work',M1:'month of work',A:'years of work',A1:'year of work',r:'At the end of 2027',c:['Old pace','Middle pace','Recent pace','Speeding up'],v:'The last measured point on the chart is a coding or research task of about 3 hours, done right 8 times out of 10. The rest is estimate and projection.',n:'the task doubles # times',e:['measured: 3 h','your result'],loc:'en-US'},
+es:{t:'Cambia el ritmo y mira hasta dónde llega la línea',d:'El tamaño de la mayor tarea que la IA haría sola a finales de 2027.',i:'Punto de partida (estimado)',m:'Se duplica cada',f:'Al final, se duplica cada',me:'meses',h:'horas',h1:'hora',M:'meses de trabajo',M1:'mes de trabajo',A:'años de trabajo',A1:'año de trabajo',r:'A finales de 2027',c:['Ritmo antiguo','Ritmo medio','Ritmo reciente','Acelerando'],v:'El último punto medido del gráfico es una tarea de programación o investigación de unas 3 horas, con 8 aciertos de cada 10. El resto es estimación y proyección.',n:'la tarea se duplica # veces',e:['medido: 3 h','tu cuenta'],loc:'es-ES'}};
+const L=T[(new URLSearchParams(location.search).get('lang')||document.documentElement.lang||'pt').slice(0,2)]||T.pt;
+document.documentElement.lang=L.loc;document.title='A Conta dos 300 Anos · '+L.t;
+const ANO=2000,MES=ANO/12,PROJ=15.2,F=[[7,7],[3.3,3.3],[1.7,1.7],[1.7,.69]];
+const nd=(m,a,b)=>Math.abs(a-b)<1e-9?m/a:m/(a-b)*Math.log(a/b);
+const num=n=>n.toLocaleString(L.loc,{maximumFractionDigits:n<10?1:0});
+const hum=h=>{const [n,a,b]=h>=ANO?[h/ANO,L.A1,L.A]:h>=MES?[h/MES,L.M1,L.M]:[h,L.h1,L.h];const t=num(n);return t+' '+(t==='1'||(n<2&&L.loc!=='en-US')?a:b)};
+const $=s=>document.querySelector(s);
+$('#calc').innerHTML=`<nav class="lg">${[["pt","PT"],["en","EN"],["es","ES"]].map(([k,n])=>`<a href="?lang=${k}"${T[k]===L?' aria-current="true"':""}>${n}</a>`).join("")}</nav><h1>${L.t}</h1><p>${L.d}</p><div class="g"><div class="cx"><div class="bt">${L.c.map((c,i)=>`<button type="button" data-c="${i}">${c}</button>`).join('')}</div>
+<label>${L.i} <output id="oi"></output><input id="i" type="range" min="1" max="100" step="1" value="40"></label>
+<label>${L.m} <output id="oa"></output><input id="a" type="range" min="0.5" max="12" step="0.1" value="1.7"></label>
+<label>${L.f} <output id="ob"></output><input id="b" type="range" min="0.5" max="12" step="0.01" value="0.69"></label></div>
+<div class="cx"><div class="s">${L.r}</div><div class="r" id="r" aria-live="polite"></div><div class="s" id="n"></div><svg viewBox="0 0 520 250" role="img" aria-label="${L.t}" id="g"></svg><div class="av">${L.v}</div></div></div>`;
+function pinta(){const i=+$('#i').value,a=+$('#a').value,b=+$('#b').value,n=nd(PROJ,a,b),h=i*2**n;
+$('#oi').textContent=hum(i);$('#oa').textContent=num(a)+' '+L.me;$('#ob').textContent=b.toLocaleString(L.loc,{maximumFractionDigits:2})+' '+L.me;$('#r').textContent=hum(h);$('#n').textContent=L.n.replace('#',num(n));
+document.querySelectorAll('[data-c]').forEach((e,k)=>e.setAttribute('aria-pressed',Math.abs(F[k][0]-a)<.01&&Math.abs(F[k][1]-b)<.02));
+const topo=Math.max(6.2,Math.log10(h)+.35);const y=v=>225-Math.max(0,Math.log10(v)/topo)*205,x=k=>150+k/PROJ*330;let p='';for(let k=0;k<=PROJ+.01;k+=PROJ/30){const e=a+(b-a)*k/PROJ;p+=(p?'L':'M')+x(k).toFixed(1)+' '+y(i*2**nd(k||1e-6,a,k?e:a)).toFixed(1)}
+$('#g').innerHTML=[[1,'1 '+L.h1],[MES,'1 '+L.M1.split(' ')[0]],[ANO,'1 '+L.A1.split(' ')[0]],[ANO*300,'300 '+L.A.split(' ')[0]]].map(([v,t])=>`<line x1="82" x2="500" y1="${y(v)}" y2="${y(v)}" stroke="#2b2b36"/><text x="74" y="${y(v)+5}" text-anchor="end">${t}</text>`).join('')
++`<path d="M105 ${y(3)}L150 ${y(i)}" stroke="#a9a9b6" stroke-dasharray="5 5" fill="none" stroke-width="2"/><path d="${p}" fill="none" stroke="#FACC15" stroke-width="4"/><circle cx="105" cy="${y(3)}" r="7" fill="#fff"/><text x="112" y="${y(3)+22}">${L.e[0]}</text><circle cx="150" cy="${y(i)}" r="6" fill="#0c0c10" stroke="#fff" stroke-width="2"/><circle cx="480" cy="${y(h)}" r="8" fill="#FACC15"/>`}
+$('#calc').addEventListener('input',e=>{if(e.target.id==='a'&&+$('#b').value>+$('#a').value||e.target.id==='a'&&document.querySelector('[aria-pressed=true]')&&$('#b').value==$('#a').dataset.v)$('#b').value=$('#a').value;$('#a').dataset.v=$('#a').value;pinta()});
+$('#calc').addEventListener('click',e=>{const c=e.target.dataset.c;if(c==null)return;$('#i').value=40;$('#a').value=F[c][0];$('#b').value=F[c][1];pinta()});pinta();
+</script></body></html>
