@@ -31,7 +31,7 @@ Full guide: **https://inematds.github.io/ia-300x-2027/guia/en/** · [Open the ca
 Paste this into a new conversation:
 
 ```
-Read https://github.com/inematds/ia-300x-2027 (README and the kit folder). Explain to me in plain language where the 300-year calculation comes from and what in it was measured. Then help me measure the biggest task you finish for me without me fixing it: ask for three tasks I know how to check, help me say what the result has to look like, make five cases, and let me judge. Do not make up any number or source.
+Read https://github.com/inematds/ia-300x-2027 (README and the kit folder). Explain to me in plain language where the 300-year calculation comes from and what in it was measured. Then help me measure the biggest task you finish for me without me fixing it: ask for three tasks I know how to check, help me say what the result has to look like, do the task in five different cases, and let me judge the results. Do not make up any number or source.
 ```
 
 ## How much it costs

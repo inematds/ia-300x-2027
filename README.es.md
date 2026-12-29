@@ -21,7 +21,7 @@ Guía completa: **https://inematds.github.io/ia-300x-2027/guia/es/** · [Abrir l
 
 | Ritmo | La tarea se duplica cada | En el gráfico | En nuestro cálculo |
 |---|---|---|---|
-| Antiguo (2019 a 2025) | 7 meses | 1 mes | 1,1 meses |
+| Antiguo (2019 a 2025) | 7 meses | 1 mes | 1,1 mes |
 | Intermedio (2024 a inicios de 2026) | 3,3 meses | 5 meses | 5,8 meses |
 | Reciente (desde finales de 2025, estimado) | 1,7 meses | 9 años | 9,8 años |
 | Acelerando | de 1,7 meses hasta 3 semanas | 300 años (de 75 a 1.900) | 243 años |
