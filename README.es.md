@@ -12,6 +12,8 @@ Un cálculo que se volvió viral dice que, para finales de 2027, una IA hará so
 
 Guía completa: **https://inematds.github.io/ia-300x-2027/guia/es/** · [Abrir la calculadora](https://inematds.github.io/ia-300x-2027/guia/assets/calculadora.html?lang=es)
 
+🎬 Video: [¿300 años de trabajo hechos por la IA para finales de 2027? El cálculo que se hizo viral, verificado](https://www.youtube.com/watch?v=czFHuzr_R-U) (en portugués, 5 min 21 s)
+
 ## La respuesta corta
 
 - **300 años** es el tamaño de la tarea, contado en el tiempo de una persona. No es la IA encendida durante 300 años.

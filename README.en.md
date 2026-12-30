@@ -12,6 +12,8 @@ A calculation that went viral says that, by the end of 2027, an AI will do on it
 
 Full guide: **https://inematds.github.io/ia-300x-2027/guia/en/** · [Open the calculator](https://inematds.github.io/ia-300x-2027/guia/assets/calculadora.html?lang=en)
 
+🎬 Video: [300 years of work done by AI by the end of 2027? The viral calculation, fact-checked](https://www.youtube.com/watch?v=czFHuzr_R-U) (in Portuguese, 5 min 21 s)
+
 ## The short answer
 
 - **300 years** is the size of the task, counted in one person's time. It is not the AI running for 300 years.
